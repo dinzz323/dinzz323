@@ -14,23 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Perbarui jam di README
-        run: |
-          DAYS=(Minggu Senin Selasa Rabu Kamis Jumat Sabtu)
-          MONTHS=("" Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember)
-          export TZ=Asia/Jakarta
-          H=$(date +%H:%M)
-          W=$(date +%w)
-          D=$(date +%-d)
-          M=$(date +%-m)
-          Y=$(date +%Y)
-          NOW="🕐 $H WIB • ${DAYS[$W]}, $D ${MONTHS[$M]} $Y"
-          sed -i "s|<!--CLOCK_START-->.*<!--CLOCK_END-->|<!--CLOCK_START-->$NOW<!--CLOCK_END-->|" README.md
+      - name: Generate jam SVG
+        run: python3 scripts/generate_clock.py
 
       - name: Commit perubahan
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add assets/clock.svg
           git diff --cached --quiet || git commit -m "chore: perbarui jam WIB"
           git push
