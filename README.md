@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://github.com/dinzz323"><img src="https://github.com/dinzz323.png?size=180" width="140" alt="Profil GitHub dinzz323" /></a>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=dinzz323&fontSize=68&fontColor=6EE7F9&fontAlignY=38&desc=TECH%20ENTHUSIAST%20%26%20WEB%20DEVELOPER&descSize=16&descColor=C9D1D9&descAlignY=60&color=0B1220,132A3A,1E4A5F" width="100%" alt="Banner dinzz323" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=6EE7F9&center=true&vCenter=true&width=600&lines=Menjelajahi+web+modern;Belajar.+Membangun.+Berkembang.)](https://git.io/typing-svg)
