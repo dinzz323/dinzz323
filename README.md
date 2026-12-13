@@ -46,8 +46,6 @@
 
 <br>
 
-*Diperbarui otomatis setiap 15 menit oleh GitHub Actions.*
-
 </div>
 
 <br>
