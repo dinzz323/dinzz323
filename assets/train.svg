@@ -60,6 +60,6 @@
   </g>
   <rect x="20" y="230" width="760" height="86" rx="8" fill="#161b22" stroke="#30363d"/>
   <text x="36" y="256" font-family="Fira Code, monospace" font-size="16" fill="#8b949e">$ date --zone=Asia/Makassar</text>
-  <text x="36" y="280" font-family="Fira Code, monospace" font-size="16" fill="#58a6ff">Sabtu, 19 Desember 2026 10:29:18 WITA</text>
+  <text x="36" y="280" font-family="Fira Code, monospace" font-size="16" fill="#58a6ff">Sabtu, 19 Desember 2026 16:28:09 WITA</text>
   <text x="36" y="304" font-family="Fira Code, monospace" font-size="16" fill="#7ee787">$ status: kereta berjalan<tspan class="blink">_</tspan></text>
 </svg>
