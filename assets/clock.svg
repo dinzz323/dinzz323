@@ -5,7 +5,7 @@
     @keyframes blink { to { visibility: hidden; } }
   </style>
   <rect width="560" height="200" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <text x="280" y="115" text-anchor="middle" font-size="72" class="digit">08<tspan class="colon">:</tspan>37<tspan class="colon">:</tspan>08</text>
+  <text x="280" y="115" text-anchor="middle" font-size="72" class="digit">14<tspan class="colon">:</tspan>43<tspan class="colon">:</tspan>13</text>
   <text x="280" y="152" text-anchor="middle" font-family="Fira Code, monospace" font-size="20" fill="#7ee787">WITA</text>
   <text x="280" y="180" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#8b949e">Sabtu, 26 Desember 2026</text>
 </svg>
